@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data ><book name=\"About RSW\" src=\"toc1.js\" /><book name=\"Intended Use and Users\" src=\"toc2.js\" /><book name=\"Safety\" src=\"toc3.js\" /><book name=\"Getting Started\" src=\"toc4.js\" /><book name=\"Support modalities and products\" src=\"toc5.js\" /><book name=\"Exploring the Dashboard\" src=\"toc6.js\" /></data>";

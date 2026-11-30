@@ -1,0 +1,14 @@
+// Publish project specific data
+(function() {
+rh = window.rh;
+model = rh.model;
+
+rh.consts('DEFAULT_TOPIC', encodeURI("#RSW-Help/About_RSW/About_RSW.htm".substring(1)));
+rh.consts('START_FILEPATH', encodeURI('index.html'));
+rh.consts('HELP_ID', 'F61D802A-500A-4E36-A241-0C0BD83BF387' || 'preview');
+rh.consts('LNG_STOP_WORDS', ["a", "about", "after", "against", "all", "also", "among", "an", "and", "are", "as", "at", "be", "became", "because", "been", "between", "but", "by", "can", "come", "do", "during", "each", "early", "for", "form", "found", "from", "had", "has", "have", "he", "her", "his", "however", "in", "include", "into", "is", "it", "its", "late", "later", "made", "many", "may", "me", "med", "more", "most", "near", "no", "non", "not", "of", "on", "only", "or", "other", "over", "several", "she", "some", "such", "than", "that", "the", "their", "then", "there", "these", "they", "this", "through", "to", "under", "until", "use", "was", "we", "were", "when", "where", "which", "who", "with", "you"]);
+rh.consts('LNG_SUBSTR_SEARCH', 0);
+
+model.publish(rh.consts('KEY_DIR'), "ltr");
+model.publish(rh.consts('KEY_LNG'), {"SearchResultsPerScreen":"Search results per page","Reset":"Reset","SyncToc":"SyncToc","HomeButton":"Home","WebSearchButton":"WebSearch","HighlightSearchResults":"Highlight Search Results","GlossaryFilterTerms":"Filter Term","ApplyTip":"Apply","WebSearch":"WebSearch","Show":"Show","ShowAll":"All","EnableAndSearch":"Display results with all search words","Next":"Next","Print":"Print","PreviousLabel":"Previous","NoScriptErrorMsg":"Enable JavaScript support in the browser to view this page.","Search":"-Search-","Hide":"Hide","Contents":"Contents","ShowHide":"Show/Hide","Canceled":"Canceled","Loading":"Loading...","EndOfResults":"End of search results.","SidebarToggleTip":"Expand/Collapse","Logo":"Logo","ContentFilterChanged":"Content filter is changed, search again","Logo/Author":"Powered By","JS_alert_LoadXmlFailed":"Failed to load XML file","Searching":"Searching...","SearchTitle":"Search","Disabled Next":">>","JS_alert_InitDatabaseFailed":"Failed to initialize database","Cancel":"Cancel","UnknownError":"Unknown error","ResultsFoundText":"%1 result(s) found for %2","Seperate":"|","Index":"Index","TopicsNotFound":"No results found","SearchPageTitle":"Search Results","Glossary":"Glossary","Filter":"Filter","TableOfContents":"Table of Contents","NextLabel":"Next","HideAll":"Hide All","Disabled Prev":"<<","SearchOptions":"Search Options","Back":"Back","Prev":"Previous","ToTopTip":"Go to top","NavTip":"Menu","JS_alert_InvalidExpression_1":"The search string you typed is not valid.","IndexFilterKewords":"Filter Keyword","IeCompatibilityErrorMsg":"This page cannot be viewed in Internet Explorer 8 or earlier version."});
+})();

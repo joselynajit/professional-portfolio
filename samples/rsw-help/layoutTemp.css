@@ -1,0 +1,27 @@
+@font-face {
+  font-family: Centrale Sans Regular;
+  src: url('assets/Fonts/CentraleSans-Regular.otf') format('opentype');
+}
+
+@font-face {
+  font-family: CentraleSans XBold;
+  src: url('assets/Fonts/CentraleSans-Bold.otf') format('opentype');
+}
+
+@font-face {
+  font-family: CentraleSans Book;
+  src: url('assets/Fonts/CentraleSans-Book.otf') format('opentype');
+}
+
+@font-face {
+  font-family: CentraleSansCnd Book;
+  src: url('assets/Fonts/CentraleSansCnd-Book.otf') format('opentype');
+}
+
+body{
+ font-family:"Centrale Sans Regular";
+}
+
+.helpFileHeader{
+ font-family:"Centrale Sans Regular";
+}

@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data  src=\"toc.js\"  name=\"Safety\"><item name=\"Safety\" url=\"RSW-Help/Safety/Safety.htm\" /></data>";
